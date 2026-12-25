@@ -1,5 +1,4 @@
-﻿
-import os
+﻿import os
 import logging
 import warnings
 import re
@@ -74,8 +73,6 @@ def format_context(chunks_with_scores):
             f"раздел: {c['section']}"
         )
 
-        # Для таблиц используем развёрнутое представление.
-        # Для обычного текста используем исходный фрагмент.
         if c.get("type") == "table":
             content = c.get("index_text") or c["text"]
         else:
